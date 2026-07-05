@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ubaid - Developer Portfolio</title>
+    <link rel="stylesheet" href="<link rel=" preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 70px;
+            background-color: lavender;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: black;
+        }
+
+        nav ul li a:hover {
+            color: #00e5ff;
+            font-size: 1rem;
+        }
+
+        .left {
+            color: black;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+
+        body {
+            background-color: silver;
+            color: black;
+            font-family: "Poppins", sans-serif;
+            ;
+        }
+
+        .firstsection {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 23px 0;
+
+        }
+
+        .firstsection>div {
+            width: 30%;
+
+
+        }
+
+
+
+        .leftsection {
+            margin: 30px 0;
+            font-size: 3rem;
+            line-height: 1.2;
+
+
+        }
+
+        .leftsection .btn {
+            padding: 12px;
+            background-color: #8E24AA;
+            color: white;
+            border: 2px solid black;
+            border-radius: 6px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .leftsection .btn:hover {
+            background: #00e5ff;
+            color: #000;
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px #00e5ff;
+        }
+
+        .rightsection img {
+            margin: 20px;
+
+        }
+
+
+        .purple {
+            color: rgb(75, 4, 4);
+            font-weight: 700;
+        }
+
+        #element {
+            color: rgb(75, 4, 4);
+            ;
+        }
+
+        p {
+            width: 100%;
+            border: 2px solid#333;
+            padding: 15px;
+            border-radius: 10px;
+            background-color: #f5f5f5;
+            text-align: justify;
+            line-height: 1.6;
+        }
+
+
+
+
+
+
+
+
+
+        .firstsection>div {
+            width: 45%;
+        }
+
+        .rightsection img {
+            width: 700px;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .footer {
+            background: #0f172a;
+            color: #fff;
+            margin-top: 80px;
+            padding-top: 60px;
+        }
+
+        .footer-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 40px;
+        }
+
+        .footer-box h2,
+        .footer-box h3 {
+            margin-bottom: 18px;
+            color: #00e5ff;
+        }
+
+        .footer-box p {
+            background: none;
+            border: none;
+            padding: 0;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .footer-box ul {
+            list-style: none;
+        }
+
+        .footer-box ul li {
+            margin: 12px 0;
+        }
+
+        .footer-box ul li a {
+            text-decoration: none;
+            color: #cbd5e1;
+            transition: .3s;
+        }
+
+        .footer-box ul li a:hover {
+            color: #00e5ff;
+            padding-left: 8px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            text-decoration: none;
+            color: white;
+            padding: 10px 18px;
+            border: 2px solid #00e5ff;
+            border-radius: 30px;
+            transition: .4s;
+        }
+
+        .social-links a:hover {
+            background: #00e5ff;
+            color: #000;
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px #00e5ff;
+        }
+
+        .footer-bottom {
+            margin-top: 50px;
+            border-top: 1px solid rgba(255, 255, 255, .2);
+            text-align: center;
+            padding: 25px;
+        }
+
+        .footer-bottom p {
+            background: none;
+            border: none;
+            color: #94a3b8;
+        }
+
+        /*avator
+.avatar{
+    width:70px;
+    height:70px;
+    background:linear-gradient(135deg,#00e5ff,#0077ff);
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:32px;
+    font-weight:bold;
+    font-family:"Poppins", sans-serif;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.avatar:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px #00e5ff;
+}
+*/
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .avatar {
+            width: 45px;
+            height: 45px;
+            background: #8E24AA;
+            ;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            font-weight: bold;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .left {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <section>
+            <nav>
+                <div class="logo">
+                    <div class="avatar">U</div>
+                    <div class="left">Ubaid's Portfolio</div>
+                </div>
+                <div class="right">
+                    <ul>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about.html">About</a></li>
+                        <li><a href="/projects.html">Projects</a></li>
+                        <li><a href="/contact.html">Contact Me</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </section>
+    </header>
+    <main>
+        <section class="firstsection">
+            <div class="leftsection">Hi, My name is <span class="purple">UBAID </span>
+                <div>and I am a passionate</div>
+
+                <span id="element"></span>
+                <div class="buttons">
+                    <a href="resume.pdf" class="btn" target="_blank">
+                        Download Resume
+                    </a>
+
+                    <a href="https://github.com/shahubaid702-source" class="btn" target="_blank">
+                        Visit GitHub
+                    </a>
+                </div>
+            </div>
+            <div class="rightsection">
+                <img src="image.png" alt="">
+            </div>
+
+        </section>
+
+        <hr>
+        <p>I'm a passionate Web Developer dedicated to creating modern, responsive, and user-friendly digital
+            experiences. I enjoy transforming ideas into clean, functional, and visually appealing websites and
+            applications. My expertise includes HTML, CSS, JavaScript, React.js, Flutter, Firebase, Git, GitHub,
+            Responsive Design, REST APIs, and UI/UX fundamentals**. In addition to web development, I have a background
+            in **Accounting and Bookkeeping**, which has strengthened my analytical thinking and attention to detail. I
+            believe in continuous learning, writing clean and maintainable code, and solving real-world problems through
+            technology. I'm always excited to take on new challenges, collaborate with others, and build projects that
+            create meaningful impact.
+        </p>
+        <br>
+        <p>I'm **Ubaid Shah**, a passionate Web Developer with a unique blend of technical expertise and financial
+            management experience. Before transitioning into technology, I spent <b>9 years at Maruti Suzuki as an
+                Assistant Manager – Accounts, </b> I gained extensive experience in accounting, financial reporting,
+            bookkeeping, budgeting, reconciliation, and data analysis. This strong professional background has helped me
+            develop exceptional analytical, organizational, and problem-solving skills.
+
+            Today, I combine my business knowledge with modern web development technologies to build responsive,
+            user-friendly, and high-performance applications. My technical skills include **HTML, CSS, JavaScript,
+            React.js, Flutter, Firebase, Git, GitHub, REST APIs, Responsive Web Design, and UI/UX fundamentals**. I am
+            committed to continuous learning, writing clean and maintainable code, and creating digital solutions that
+            deliver real value for businesses and users.
+        </p>
+        <footer class="footer">
+            <div class="footer-container">
+
+                <div class="footer-box">
+                    <h2>Ubaid Shah</h2>
+                    <p> Passionate Web Developer with 9 years of experience in
+                        Accounting & Finance. I build responsive, modern and
+                        user-friendly web applications.
+                    </p>
+
+                </div>
+
+                <div class="footer-box">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="/about.html">About</a></li>
+                        <li><a href="/projects.html">Projects</a></li>
+
+                        <li><a href="/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-box">
+                    <h3>Contact</h3>
+                    <p>📧 shahubaid702@gmail.com</p>
+                    <p>📱 +91 7006247133</p>
+                    <p>📍 Jammu & Kashmir, India</p>
+                </div>
+
+                <div class="footer-box">
+                    <h3>Follow Me</h3>
+
+                    <div class="social-links">
+                        <a href="https://github.com/shahubaid702-source">GitHub</a>
+                        <a href="https://www.linkedin.com/feed/?trk=guest_homepage-basic_google-one-tap-submit">LinkedIn</a>
+                        <a href="https://www.instagram.com/ubi__shah/">Instagram</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Ubaid Shah | Designed & Developed with ❤️ by Ubaid Shah</p>
+            </div>
+        </footer>
+    </main>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <!-- Setup and start animation! -->
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer', 'Web designer', 'Data analyst', 'Accounting knowledge'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
